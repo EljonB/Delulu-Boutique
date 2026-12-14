@@ -4,31 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Delulu Boutique | Atelier & Footwear</title>
-<meta name="description" content="Koleksion i kuruar UGG dhe sneakers në Delulu Boutique. Estetikë minimaliste luksoze, porosi e shpejtë në WhatsApp dhe 10% ulje shtesë.">
+<title>Delulu Boutique | Minimalist Footwear</title>
+<meta name="description" content="Delulu Boutique — koleksion i kuruar UGG dhe sneakers me estetikë minimaliste dhe porosi të shpejtë në WhatsApp.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg-ivory: #faf6f2;
-  --bg-blush: #f3e7e2;
-  --bg-surface: #ffffff;
-  --bg-espresso: #231918;
-  --bg-espresso-soft: #332523;
-  --ink-main: #231918;
-  --ink-muted: #6e5e5a;
-  --ink-light: #faf6f2;
-  --ink-light-muted: #d8c8c2;
-  --rose-accent: #b86b77;
-  --rose-deep: #96505b;
-  --champagne: #d8b49f;
-  --line: #e9ddd6;
-  --line-dark: rgba(250, 246, 242, 0.12);
-  --shadow-soft: 0 12px 34px rgba(35, 25, 24, 0.06);
-  --shadow-hover: 0 18px 42px rgba(35, 25, 24, 0.11);
+  --bg: #fbf9f7;
+  --surface: #ffffff;
+  --blush: #f5ece8;
+  --ink: #1e1817;
+  --muted: #766865;
+  --rose: #b46974;
+  --rose-dark: #934e59;
+  --border: #eae2dd;
+  --espresso: #231a19;
 }
 
 * {
@@ -42,14 +35,14 @@ html {
 }
 
 body {
-  font-family: "Plus Jakarta Sans", sans-serif;
-  background: var(--bg-ivory);
-  color: var(--ink-main);
-  overflow-x: hidden;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
-h1, h2, h3, .brand-serif {
+h1, h2, h3, .serif {
   font-family: "Cormorant Garamond", serif;
   font-weight: 600;
 }
@@ -72,2193 +65,1652 @@ img {
   display: block;
 }
 
-/* Top Bar */
-.topbar {
-  background: var(--bg-espresso);
-  color: var(--ink-light);
-  text-align: center;
-  padding: 10px 16px;
-  font-size: 11.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  font-weight: 500;
-}
-
-.topbar span {
-  color: var(--champagne);
-}
-
 /* Header */
 header {
   position: sticky;
   top: 0;
-  z-index: 120;
-  background: rgba(250, 246, 242, 0.92);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
+  z-index: 100;
+  background: rgba(251, 249, 247, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
 }
 
-.nav-wrap {
-  max-width: 1380px;
+.nav-bar {
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 18px 4%;
+  padding: 16px 4%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 20px;
 }
 
-.brand-logo {
+.logo {
   font-family: "Cormorant Garamond", serif;
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--ink-main);
-  white-space: nowrap;
+  letter-spacing: 0.05em;
+  color: var(--ink);
 }
 
-.brand-logo em {
+.logo span {
+  color: var(--rose);
   font-style: italic;
-  color: var(--rose-accent);
-  font-weight: 500;
 }
 
-.nav-menu {
+.nav-links {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 28px;
 }
 
-.nav-menu a {
+.nav-links button, .nav-links a {
+  background: none;
+  border: none;
   font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-weight: 500;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--ink-muted);
-  transition: color 0.2s ease;
+  color: var(--muted);
+  transition: color 0.2s;
 }
 
-.nav-menu a:hover {
-  color: var(--ink-main);
+.nav-links button:hover, .nav-links a:hover, .nav-links button.active-nav {
+  color: var(--ink);
 }
 
-.nav-controls {
+.nav-icons {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-.pill-btn, .circle-btn {
-  border: 1px solid var(--line);
-  background: var(--bg-surface);
-  color: var(--ink-main);
-  transition: all 0.22s ease;
-}
-
-.pill-btn {
-  padding: 9px 14px;
-  border-radius: 999px;
-  font-size: 11.5px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.pill-btn:hover {
-  border-color: var(--rose-accent);
-  background: var(--bg-blush);
-}
-
-.circle-btn {
-  width: 40px;
-  height: 40px;
+.icon-btn {
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 16px;
+  font-size: 15px;
   position: relative;
+  transition: border-color 0.2s;
 }
 
-.circle-btn:hover {
-  border-color: var(--rose-accent);
-  color: var(--rose-deep);
+.icon-btn:hover {
+  border-color: var(--rose);
 }
 
-.badge-count {
+.count-pill {
   position: absolute;
   top: -4px;
   right: -4px;
-  min-width: 19px;
-  height: 19px;
+  min-width: 18px;
+  height: 18px;
   border-radius: 999px;
-  background: var(--rose-accent);
+  background: var(--rose);
   color: #fff;
   font-size: 10px;
-  font-weight: 700;
+  font-weight: 600;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0 5px;
+  padding: 0 4px;
 }
 
-.mobile-menu-btn {
+.menu-mobile {
   display: none;
 }
 
-/* Hero Section */
-.hero {
-  max-width: 1380px;
+/* Views */
+.view-section {
+  display: none;
+}
+
+.view-section.active {
+  display: block;
+}
+
+/* Compact Minimalist Hero */
+.hero-minimal {
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 44px 4% 64px;
+  padding: 46px 4% 52px;
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 44px;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
   align-items: center;
+  border-bottom: 1px solid var(--border);
 }
 
-.hero-copy {
-  padding-right: 12px;
-}
-
-.kicker {
-  display: inline-block;
+.eyebrow {
   font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--rose-accent);
-  margin-bottom: 16px;
+  color: var(--rose);
+  font-weight: 600;
+  margin-bottom: 14px;
+  display: block;
 }
 
-.hero h1 {
-  font-size: clamp(46px, 5.6vw, 76px);
-  line-height: 1.02;
-  color: var(--ink-main);
-  margin-bottom: 20px;
+.hero-minimal h1 {
+  font-size: clamp(42px, 5vw, 68px);
+  line-height: 1.04;
+  margin-bottom: 18px;
+  color: var(--ink);
 }
 
-.hero h1 em {
+.hero-minimal h1 em {
   font-style: italic;
-  color: var(--rose-deep);
+  color: var(--rose-dark);
 }
 
-.hero p {
-  font-size: 15px;
-  line-height: 1.78;
-  color: var(--ink-muted);
-  max-width: 490px;
-  margin-bottom: 28px;
+.hero-minimal p {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--muted);
+  max-width: 460px;
+  margin-bottom: 26px;
 }
 
-.hero-actions {
+.btn-group {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 34px;
 }
 
-.btn-primary {
-  background: var(--bg-espresso);
-  color: var(--ink-light);
-  border: 1px solid var(--bg-espresso);
-  padding: 14px 26px;
+.btn-dark {
+  background: var(--espresso);
+  color: #fff;
+  border: 1px solid var(--espresso);
+  padding: 13px 24px;
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  transition: all 0.22s ease;
-}
-
-.btn-primary:hover {
-  background: var(--rose-deep);
-  border-color: var(--rose-deep);
-  transform: translateY(-1px);
-}
-
-.btn-secondary {
-  background: transparent;
-  color: var(--ink-main);
-  border: 1px solid var(--line);
-  padding: 14px 24px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  transition: all 0.22s ease;
+  transition: 0.2s;
 }
 
-.btn-secondary:hover {
-  border-color: var(--rose-accent);
-  background: var(--bg-blush);
+.btn-dark:hover {
+  background: var(--rose-dark);
+  border-color: var(--rose-dark);
 }
 
-.hero-highlights {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  border-top: 1px solid var(--line);
-  padding-top: 22px;
-}
-
-.hero-highlights strong {
-  display: block;
-  font-size: 13px;
-  color: var(--ink-main);
-  margin-bottom: 3px;
-}
-
-.hero-highlights span {
-  font-size: 12px;
-  color: var(--ink-muted);
-}
-
-.hero-visual {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 16px;
-  align-items: stretch;
-}
-
-.hero-frame {
-  border-radius: 22px;
-  overflow: hidden;
-  background: var(--bg-blush);
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow-soft);
-  position: relative;
-}
-
-.hero-frame.main-frame {
-  min-height: 490px;
-}
-
-.hero-frame.main-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.hero-side-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.hero-frame.side-frame {
-  flex: 1;
-  min-height: 235px;
-}
-
-.hero-frame.side-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.frame-tag {
-  position: absolute;
-  left: 16px;
-  bottom: 16px;
-  background: rgba(250, 246, 242, 0.92);
-  backdrop-filter: blur(8px);
-  color: var(--ink-main);
-  padding: 7px 14px;
+.btn-outline {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  padding: 13px 22px;
   border-radius: 999px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  border: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: 0.2s;
 }
 
-/* Sections */
-.container {
-  max-width: 1380px;
+.btn-outline:hover {
+  border-color: var(--rose);
+  background: var(--blush);
+}
+
+.hero-photo-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.photo-card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--blush);
+  aspect-ratio: 3 / 4;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Container */
+.wrap {
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 76px 4%;
+  padding: 58px 4%;
 }
 
-.section-head {
+.head-row {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin-bottom: 34px;
-}
-
-.section-head.centered {
-  justify-content: center;
-  text-align: center;
-  flex-direction: column;
-  align-items: center;
-}
-
-.section-head h2 {
-  font-size: clamp(34px, 4vw, 50px);
-  line-height: 1.08;
-  color: var(--ink-main);
-}
-
-.section-head p {
-  font-size: 14px;
-  color: var(--ink-muted);
-  max-width: 480px;
-  line-height: 1.7;
-  margin-top: 8px;
-}
-
-/* Categories */
-.category-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
-}
-
-.cat-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 20px;
-  display: grid;
-  grid-template-columns: 150px 1fr;
-  gap: 22px;
-  align-items: center;
-  box-shadow: var(--shadow-soft);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.cat-card:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-hover);
-}
-
-.cat-thumb {
-  width: 150px;
-  height: 175px;
-  border-radius: 14px;
-  overflow: hidden;
-  background: var(--bg-blush);
-}
-
-.cat-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.cat-card h3 {
-  font-size: 32px;
-  line-height: 1.1;
-  margin-bottom: 8px;
-}
-
-.cat-card p {
-  font-size: 13.5px;
-  color: var(--ink-muted);
-  line-height: 1.65;
-  margin-bottom: 16px;
-}
-
-/* Catalog Toolbar */
-.catalog-toolbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
   gap: 16px;
-  margin-bottom: 34px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid var(--line);
-}
-
-.filter-tabs {
-  display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  margin-bottom: 30px;
 }
 
-.tab-btn {
-  padding: 10px 18px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--bg-surface);
-  color: var(--ink-muted);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  transition: all 0.2s ease;
+.head-row h2 {
+  font-size: clamp(32px, 3.6vw, 44px);
+  line-height: 1.08;
 }
 
-.tab-btn:hover {
-  border-color: var(--rose-accent);
-  color: var(--ink-main);
-}
-
-.tab-btn.active {
-  background: var(--bg-espresso);
-  color: var(--ink-light);
-  border-color: var(--bg-espresso);
-}
-
-.toolbar-right {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-.input-minimal, .select-minimal {
-  background: var(--bg-surface);
-  border: 1px solid var(--line);
-  color: var(--ink-main);
-  padding: 10px 15px;
-  border-radius: 999px;
-  font-size: 12.5px;
-  outline: none;
-  min-width: 180px;
-}
-
-.input-minimal:focus, .select-minimal:focus {
-  border-color: var(--rose-accent);
+.head-row p {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin-top: 6px;
 }
 
 /* Product Grid */
-.grid-products {
+.product-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 28px 20px;
+  gap: 24px 18px;
 }
 
-.card-item {
-  background: var(--bg-surface);
-  border: 1px solid var(--line);
-  border-radius: 18px;
+.p-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  transition: border-color 0.25s, transform 0.25s;
 }
 
-.card-item:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-hover);
-  border-color: var(--champagne);
+.p-card:hover {
+  border-color: var(--rose);
+  transform: translateY(-2px);
 }
 
-.card-media {
+.p-media {
   position: relative;
   aspect-ratio: 3 / 4;
-  background: var(--bg-blush);
+  background: var(--blush);
   overflow: hidden;
 }
 
-.card-media img {
+.p-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.45s ease;
+  transition: transform 0.4s;
 }
 
-.card-item:hover .card-media img {
-  transform: scale(1.04);
+.p-card:hover .p-media img {
+  transform: scale(1.03);
 }
 
-.card-badge {
+.p-tag {
   position: absolute;
-  top: 12px;
-  left: 12px;
-  background: rgba(250, 246, 242, 0.94);
-  color: var(--ink-main);
-  border: 1px solid var(--line);
-  padding: 5px 11px;
-  border-radius: 999px;
+  top: 10px;
+  left: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
   font-size: 10px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
 }
 
-.card-actions-top {
+.p-tools {
   position: absolute;
-  top: 12px;
-  right: 12px;
+  top: 10px;
+  right: 10px;
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
 }
 
-.mini-round {
-  width: 34px;
-  height: 34px;
+.tool-circle {
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
-  border: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.92);
-  color: var(--ink-main);
-  font-size: 14px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--ink);
+  font-size: 13px;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: all 0.2s ease;
+  transition: 0.2s;
 }
 
-.mini-round:hover {
-  border-color: var(--rose-accent);
-  background: var(--bg-blush);
+.tool-circle:hover, .tool-circle.active-tool {
+  border-color: var(--rose);
+  background: var(--blush);
+  color: var(--rose-dark);
 }
 
-.mini-round.saved {
-  color: var(--rose-deep);
-  border-color: var(--rose-accent);
-  background: #fdecef;
-}
-
-.card-body {
-  padding: 16px;
+.p-info {
+  padding: 14px;
   display: flex;
   flex-direction: column;
   flex: 1;
 }
 
-.card-cat {
-  font-size: 10.5px;
-  text-transform: uppercase;
+.p-meta-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.p-cat {
+  font-size: 10px;
   letter-spacing: 0.12em;
-  color: var(--rose-accent);
-  font-weight: 700;
-  margin-bottom: 5px;
+  text-transform: uppercase;
+  color: var(--rose);
+  font-weight: 600;
 }
 
-.card-title {
+.size-guide-link {
+  background: none;
+  border: none;
+  font-size: 11px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.size-guide-link:hover {
+  color: var(--ink);
+}
+
+.p-name {
   font-family: "Cormorant Garamond", serif;
-  font-size: 22px;
+  font-size: 21px;
   font-weight: 700;
-  color: var(--ink-main);
   line-height: 1.15;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
-.card-prices {
+.p-price-line {
   display: flex;
   align-items: baseline;
   gap: 8px;
   margin-bottom: 12px;
 }
 
-.price-current {
-  font-size: 14.5px;
-  font-weight: 700;
-  color: var(--ink-main);
+.p-now {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
 }
 
-.price-before {
+.p-was {
   font-size: 12px;
-  color: var(--ink-muted);
+  color: var(--muted);
   text-decoration: line-through;
 }
 
-.card-controls {
+.p-buy-row {
   margin-top: auto;
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 8px;
 }
 
-.select-size {
-  padding: 10px 12px;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--bg-ivory);
-  color: var(--ink-main);
+.p-size {
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
   font-size: 12px;
   outline: none;
 }
 
-.select-size:focus {
-  border-color: var(--rose-accent);
-}
-
-.add-btn {
-  padding: 10px 14px;
-  border-radius: 10px;
-  border: 1px solid var(--bg-espresso);
-  background: var(--bg-espresso);
-  color: var(--ink-light);
-  font-size: 11.5px;
-  font-weight: 600;
+.p-add {
+  padding: 9px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--espresso);
+  background: var(--espresso);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 500;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  white-space: nowrap;
-  transition: all 0.2s ease;
 }
 
-.add-btn:hover {
-  background: var(--rose-deep);
-  border-color: var(--rose-deep);
+.p-add:hover {
+  background: var(--rose-dark);
+  border-color: var(--rose-dark);
 }
 
-.empty-state {
-  grid-column: 1 / -1;
+.view-more-bar {
+  margin-top: 34px;
   text-align: center;
-  padding: 56px 20px;
-  background: var(--bg-surface);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  color: var(--ink-muted);
 }
 
-/* Recently Viewed Strip */
-.recent-strip {
-  margin-top: 56px;
-  padding-top: 32px;
-  border-top: 1px solid var(--line);
+/* Compact Offer Strip on Home */
+.offer-strip {
+  background: var(--blush);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
-.recent-header {
+.offer-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 42px 4%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 18px;
+  gap: 24px;
+  flex-wrap: wrap;
 }
 
-.recent-header h3 {
-  font-size: 28px;
+.offer-inner h3 {
+  font-size: 32px;
+  line-height: 1.1;
+  margin-bottom: 6px;
 }
 
-.recent-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-  gap: 14px;
+.offer-inner p {
+  font-size: 13.5px;
+  color: var(--muted);
 }
 
-.recent-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 10px;
+.offer-form {
   display: flex;
-  align-items: center;
-  gap: 12px;
-  cursor: pointer;
-  transition: border-color 0.2s ease;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
-.recent-card:hover {
-  border-color: var(--rose-accent);
-}
-
-.recent-card img {
-  width: 52px;
-  height: 64px;
-  object-fit: cover;
-  border-radius: 9px;
-}
-
-.recent-card strong {
-  display: block;
-  font-size: 13px;
-  color: var(--ink-main);
-}
-
-.recent-card span {
-  font-size: 12px;
-  color: var(--rose-deep);
-  font-weight: 600;
-}
-
-/* Editorial / Reviews Band */
-.editorial-band {
-  background: var(--bg-blush);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-
-.reviews-three {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-
-.quote-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 28px;
-  box-shadow: var(--shadow-soft);
-}
-
-.quote-stars {
-  color: var(--rose-accent);
-  font-size: 13px;
-  letter-spacing: 2px;
-  margin-bottom: 14px;
-}
-
-.quote-card p {
-  font-size: 14px;
-  line-height: 1.75;
-  color: var(--ink-main);
-  margin-bottom: 18px;
-}
-
-.quote-card strong {
-  display: block;
-  font-size: 13px;
-  color: var(--ink-main);
-}
-
-.quote-card span {
-  font-size: 11.5px;
-  color: var(--ink-muted);
-}
-
-/* VIP Club / Offer Box */
-.vip-card {
-  background: var(--bg-espresso);
-  color: var(--ink-light);
-  border-radius: 26px;
-  padding: 52px 40px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 36px;
-  align-items: center;
-  box-shadow: var(--shadow-hover);
-}
-
-.vip-card h2 {
-  font-size: clamp(34px, 4vw, 48px);
-  color: #fff;
-  line-height: 1.08;
-  margin-bottom: 12px;
-}
-
-.vip-card p {
-  color: var(--ink-light-muted);
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-.vip-form {
-  display: flex;
-  gap: 10px;
-}
-
-.vip-form input {
-  flex: 1;
-  min-width: 0;
-  padding: 14px 18px;
+.offer-form input {
+  padding: 12px 16px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  background: var(--bg-espresso-soft);
-  color: #fff;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  min-width: 240px;
+  font-size: 13px;
   outline: none;
 }
 
-.vip-form input:focus {
-  border-color: var(--champagne);
+/* FULL CATALOG PAGE (VIEW 2) */
+.catalog-page-header {
+  background: var(--blush);
+  border-bottom: 1px solid var(--border);
+  padding: 36px 4%;
 }
 
-.vip-btn {
-  padding: 14px 24px;
-  border-radius: 999px;
-  border: none;
-  background: var(--champagne);
-  color: var(--bg-espresso);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  transition: background 0.2s ease;
+.catalog-page-inner {
+  max-width: 1320px;
+  margin: 0 auto;
 }
 
-.vip-btn:hover {
-  background: #fff;
-}
-
-.vip-result {
-  margin-top: 14px;
-  font-size: 13px;
-  color: var(--champagne);
-  line-height: 1.65;
-}
-
-.code-chip {
+.back-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  background: rgba(216, 180, 159, 0.16);
-  border: 1px dashed var(--champagne);
-  color: #fff;
-  padding: 6px 14px;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 8px 16px;
   border-radius: 999px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 18px;
 }
 
-.copy-mini {
-  background: var(--champagne);
-  color: var(--bg-espresso);
-  border: none;
+.back-btn:hover {
+  border-color: var(--rose);
+}
+
+.catalog-controls {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill-filter {
+  padding: 9px 16px;
   border-radius: 999px;
-  padding: 3px 10px;
-  font-size: 10.5px;
-  font-weight: 700;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.pill-filter.active {
+  background: var(--espresso);
+  color: #fff;
+  border-color: var(--espresso);
+}
+
+.advanced-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 28px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.color-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.color-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  position: relative;
+}
+
+.color-dot.active {
+  outline: 2px solid var(--rose);
+  outline-offset: 2px;
+}
+
+.price-range-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-left: auto;
+}
+
+/* Floating Compare Bar */
+.compare-dock {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--espresso);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 999px;
+  display: none;
+  align-items: center;
+  gap: 14px;
+  z-index: 150;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+  font-size: 12.5px;
+}
+
+.compare-dock.visible {
+  display: flex;
 }
 
 /* Footer */
 footer {
-  background: var(--bg-espresso);
-  color: var(--ink-light);
-  padding: 58px 4% 26px;
-  border-top: 1px solid var(--line-dark);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 40px 4% 24px;
 }
 
-.footer-inner {
-  max-width: 1380px;
+.footer-row {
+  max-width: 1320px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 40px;
-  padding-bottom: 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
 }
 
-.footer-inner p {
-  color: var(--ink-light-muted);
-  font-size: 13px;
-  line-height: 1.8;
-  max-width: 350px;
-  margin-top: 12px;
+.footer-links {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: var(--muted);
 }
 
-.footer-col h4 {
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--champagne);
-  margin-bottom: 16px;
-}
-
-.footer-col a, .footer-col button {
-  display: block;
+.footer-links button {
   background: none;
   border: none;
-  padding: 0;
-  text-align: left;
-  color: var(--ink-light-muted);
-  font-size: 13px;
-  margin-bottom: 12px;
+  color: inherit;
 }
 
-.footer-col a:hover, .footer-col button:hover {
-  color: #fff;
+.footer-links a:hover, .footer-links button:hover {
+  color: var(--ink);
 }
 
-.footer-bottom {
-  max-width: 1380px;
-  margin: 0 auto;
-  padding-top: 20px;
-  border-top: 1px solid var(--line-dark);
+.copy-line {
+  max-width: 1320px;
+  margin: 18px auto 0;
   text-align: center;
-  font-size: 12px;
-  color: var(--ink-light-muted);
+  font-size: 11.5px;
+  color: var(--muted);
 }
 
-/* Backdrop & Drawer */
-.backdrop {
+/* Drawers & Modals */
+.overlay {
   position: fixed;
   inset: 0;
-  background: rgba(35, 25, 24, 0.55);
-  backdrop-filter: blur(4px);
+  background: rgba(30, 24, 23, 0.45);
+  backdrop-filter: blur(3px);
   z-index: 200;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.25s ease;
+  transition: 0.2s;
 }
 
-.backdrop.open {
+.overlay.open {
   opacity: 1;
   visibility: visible;
 }
 
-.drawer {
+.cart-panel {
   position: fixed;
   top: 0;
   right: 0;
-  width: min(430px, 100%);
+  width: min(410px, 100%);
   height: 100%;
-  background: var(--bg-surface);
+  background: var(--surface);
   z-index: 210;
   transform: translateX(100%);
-  transition: transform 0.3s ease;
+  transition: transform 0.28s ease;
   display: flex;
   flex-direction: column;
-  box-shadow: -10px 0 36px rgba(35, 25, 24, 0.14);
+  border-left: 1px solid var(--border);
 }
 
-.drawer.open {
+.cart-panel.open {
   transform: translateX(0);
 }
 
-.drawer-top {
-  padding: 22px;
-  border-bottom: 1px solid var(--line);
+.panel-head {
+  padding: 20px;
+  border-bottom: 1px solid var(--border);
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.drawer-top h2 {
-  font-size: 28px;
-}
-
-.x-btn {
-  width: 36px;
-  height: 36px;
+.close-x {
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  border: 1px solid var(--line);
-  background: var(--bg-ivory);
-  color: var(--ink-main);
-  font-size: 20px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 18px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
-.drawer-body {
+.panel-body {
   flex: 1;
   overflow-y: auto;
-  padding: 20px 22px;
+  padding: 18px 20px;
 }
 
-.cart-row {
+.c-item {
   display: grid;
-  grid-template-columns: 74px 1fr auto;
-  gap: 14px;
-  padding-bottom: 16px;
-  margin-bottom: 16px;
-  border-bottom: 1px solid var(--line);
+  grid-template-columns: 68px 1fr auto;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
 }
 
-.cart-row img {
-  width: 74px;
-  height: 92px;
+.c-item img {
+  width: 68px;
+  height: 86px;
   object-fit: cover;
-  border-radius: 10px;
-  background: var(--bg-blush);
+  border-radius: 8px;
 }
 
-.cart-row h4 {
-  font-size: 14px;
-  font-weight: 700;
-  margin-bottom: 4px;
-}
-
-.cart-row small {
-  display: block;
-  color: var(--ink-muted);
-  font-size: 12px;
-  margin-bottom: 8px;
-}
-
-.qty-box {
+.qty-pill {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  border: 1px solid var(--line);
+  gap: 8px;
+  border: 1px solid var(--border);
   border-radius: 999px;
   padding: 2px 8px;
+  margin-top: 6px;
 }
 
-.qty-box button {
+.qty-pill button {
   background: none;
   border: none;
-  font-size: 14px;
-  padding: 2px 4px;
-  color: var(--ink-main);
+  font-size: 13px;
 }
 
-.remove-link {
-  background: none;
-  border: none;
-  color: var(--rose-deep);
-  font-size: 11.5px;
-  margin-top: 8px;
-  display: block;
+.panel-foot {
+  padding: 18px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
 }
 
-.drawer-foot {
-  padding: 20px 22px;
-  border-top: 1px solid var(--line);
-  background: var(--bg-ivory);
-}
-
-.total-line {
-  display: flex;
-  justify-content: space-between;
-  font-size: 16px;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-
-/* Modals */
-.modal-wrap {
+.modal-box {
   position: fixed;
   inset: 0;
   z-index: 300;
-  padding: 20px;
+  padding: 18px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(35, 25, 24, 0.62);
-  backdrop-filter: blur(5px);
+  background: rgba(30, 24, 23, 0.55);
+  backdrop-filter: blur(4px);
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.22s ease;
+  transition: 0.2s;
 }
 
-.modal-wrap.open {
+.modal-box.open {
   opacity: 1;
   visibility: visible;
 }
 
-.modal-panel {
-  width: min(500px, 100%);
+.modal-card {
+  width: min(520px, 100%);
   max-height: 90vh;
   overflow-y: auto;
-  background: var(--bg-surface);
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  padding: 30px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 26px;
   position: relative;
-  box-shadow: var(--shadow-hover);
 }
 
-.modal-panel h2 {
-  font-size: 32px;
-  margin-bottom: 6px;
+.form-row {
+  margin-bottom: 12px;
 }
 
-.modal-sub {
-  font-size: 13px;
-  color: var(--ink-muted);
-  margin-bottom: 22px;
-  line-height: 1.65;
-}
-
-.field {
-  margin-bottom: 14px;
-}
-
-.field label {
+.form-row label {
   display: block;
   font-size: 12px;
-  font-weight: 600;
-  color: var(--ink-main);
-  margin-bottom: 6px;
+  font-weight: 500;
+  margin-bottom: 5px;
 }
 
-.field input, .field textarea {
+.form-row input, .form-row textarea {
   width: 100%;
-  padding: 11px 14px;
-  border-radius: 12px;
-  border: 1px solid var(--line);
-  background: var(--bg-ivory);
-  color: var(--ink-main);
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
   font-size: 13px;
   outline: none;
 }
 
-.field input:focus, .field textarea:focus {
-  border-color: var(--rose-accent);
-}
-
-.summary-box {
-  background: var(--bg-ivory);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 14px 16px;
-  margin: 16px 0;
-}
-
-.summary-row {
-  display: flex;
-  justify-content: space-between;
-  font-size: 13px;
-  color: var(--ink-muted);
-  margin-bottom: 6px;
-}
-
-.summary-row.disc {
-  color: var(--rose-deep);
-  font-weight: 700;
-}
-
-.summary-row.grand {
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--ink-main);
-  border-top: 1px dashed var(--line);
-  padding-top: 9px;
-  margin-top: 8px;
-  margin-bottom: 0;
-}
-
-/* Quick View Layout */
-.qv-grid {
-  display: grid;
-  grid-template-columns: 180px 1fr;
-  gap: 20px;
-  align-items: start;
-}
-
-.qv-img {
-  border-radius: 14px;
-  overflow: hidden;
-  aspect-ratio: 3 / 4;
-  background: var(--bg-blush);
-}
-
-.qv-img img {
+.quiz-option {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  text-align: left;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  margin-bottom: 10px;
+  font-size: 13px;
+  transition: 0.2s;
 }
 
-/* Size Guide Table */
-.size-table {
+.quiz-option:hover, .quiz-option.selected {
+  border-color: var(--rose);
+  background: var(--blush);
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.compare-col {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--bg);
+  font-size: 12.5px;
+}
+
+.compare-col img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.size-tbl {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13px;
+  font-size: 12.5px;
   margin-top: 10px;
 }
 
-.size-table th, .size-table td {
-  padding: 10px 12px;
-  border-bottom: 1px solid var(--line);
+.size-tbl th, .size-tbl td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border);
   text-align: left;
 }
 
-.size-table th {
-  background: var(--bg-ivory);
-  font-weight: 700;
-}
-
-/* Toast */
-.toast-msg {
+.toast {
   position: fixed;
-  bottom: 24px;
+  bottom: 22px;
   left: 50%;
-  transform: translate(-50%, 16px);
-  background: var(--bg-espresso);
+  transform: translate(-50%, 14px);
+  background: var(--espresso);
   color: #fff;
-  padding: 12px 22px;
+  padding: 11px 20px;
   border-radius: 999px;
-  font-size: 12.5px;
-  font-weight: 600;
+  font-size: 12px;
   z-index: 600;
   opacity: 0;
   visibility: hidden;
-  transition: all 0.25s ease;
-  box-shadow: var(--shadow-hover);
-  max-width: 90%;
-  text-align: center;
+  transition: 0.22s;
 }
 
-.toast-msg.show {
+.toast.show {
   opacity: 1;
   visibility: visible;
   transform: translate(-50%, 0);
 }
 
-@media (max-width: 1060px) {
-  .hero {
+@media (max-width: 980px) {
+  .hero-minimal {
     grid-template-columns: 1fr;
   }
 
-  .grid-products {
+  .product-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .vip-card {
-    grid-template-columns: 1fr;
   }
 }
 
-@media (max-width: 760px) {
-  .nav-menu {
+@media (max-width: 720px) {
+  .nav-links {
     display: none;
     position: absolute;
     top: 100%;
     left: 0;
     right: 0;
-    background: var(--bg-surface);
-    border-bottom: 1px solid var(--line);
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
     flex-direction: column;
     align-items: flex-start;
-    padding: 20px 4%;
-    gap: 16px;
+    padding: 18px 4%;
+    gap: 14px;
   }
 
-  .nav-menu.open {
+  .nav-links.open {
     display: flex;
   }
 
-  .mobile-menu-btn {
+  .menu-mobile {
     display: inline-flex;
   }
 
-  .pill-btn .pill-label {
-    display: none;
-  }
-
-  .hero-visual {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-highlights {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-
-  .category-grid, .reviews-three {
-    grid-template-columns: 1fr;
-  }
-
-  .cat-card {
-    grid-template-columns: 110px 1fr;
-    gap: 16px;
-  }
-
-  .cat-thumb {
-    width: 110px;
-    height: 135px;
-  }
-
-  .grid-products {
+  .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px 12px;
+    gap: 16px 12px;
   }
 
-  .card-controls {
+  .p-buy-row {
     grid-template-columns: 1fr;
   }
 
-  .vip-form {
-    flex-direction: column;
+  .catalog-controls {
+    grid-template-columns: 1fr;
   }
 
-  .footer-inner {
-    grid-template-columns: 1fr;
-    gap: 26px;
-  }
-
-  .qv-grid {
-    grid-template-columns: 1fr;
+  .price-range-box {
+    margin-left: 0;
   }
 }
 </style>
 </head>
 <body>
 
-<div class="topbar">
-  Koleksioni i Kuruar · <span>Delulu Boutique</span> · Kodi <span>DELULU10</span> për 10% ulje shtesë
-</div>
-
 <header>
-  <div class="nav-wrap">
-    <a href="#top" class="brand-logo">delulu<em>.</em></a>
+  <div class="nav-bar">
+    <a href="#" class="logo" onclick="switchView('home'); return false;">delulu<span>.</span></a>
 
-    <nav class="nav-menu" id="navMenu">
-      <a href="#top">Kryefaqja</a>
-      <a href="#categories">Kategoritë</a>
-      <a href="#catalog">Koleksioni</a>
-      <a href="#reviews">Përshtypjet</a>
-      <a href="#vip">Klubi VIP</a>
+    <nav class="nav-links" id="navLinks">
+      <button type="button" id="navHome" class="active-nav" onclick="switchView('home')">Kryefaqja</button>
+      <button type="button" id="navCatalog" onclick="switchView('catalog')">Koleksioni (19)</button>
+      <button type="button" onclick="openFitFinder()">Fit Finder ✨</button>
+      <a href="#offerSection" onclick="switchView('home')">10% Ulje</a>
     </nav>
 
-    <div class="nav-controls">
-      <button type="button" class="pill-btn" id="openSizeGuide" title="Udhëzues masash">
-        <span>📏</span>
-        <span class="pill-label">Masat</span>
-      </button>
-
-      <button type="button" class="circle-btn" id="openWishlistFilter" aria-label="Shiko wishlist" title="Wishlist">
+    <div class="nav-icons">
+      <button type="button" class="icon-btn" onclick="openCatalogWithFilter('wishlist')" title="Wishlist">
         ♡
-        <span class="badge-count" id="wishCount">0</span>
+        <span class="count-pill" id="wishBadge">0</span>
       </button>
 
-      <button type="button" class="circle-btn" id="openCartBtn" aria-label="Hap shportën" title="Shporta">
+      <button type="button" class="icon-btn" onclick="openCart()" title="Shporta">
         🛍
-        <span class="badge-count" id="cartCount">0</span>
+        <span class="count-pill" id="cartBadge">0</span>
       </button>
 
-      <button type="button" class="circle-btn mobile-menu-btn" id="menuToggleBtn" aria-label="Menu">
-        ☰
-      </button>
+      <button type="button" class="icon-btn menu-mobile" id="mobileBtn" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
 
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-copy">
-      <span class="kicker">Atelier Footwear · Autumn & Winter</span>
-      <h1>Stil i butë,<br>prezencë <em>e paharrueshme.</em></h1>
+<!-- ==================== VIEW 1: SHORT COMPACT HOME ==================== -->
+<div id="homeView" class="view-section active">
+  <section class="hero-minimal">
+    <div>
+      <span class="eyebrow">Delulu Boutique · Curated Footwear</span>
+      <h1>Elegancë e qetë për <em>çdo hap.</em></h1>
       <p>
-        Modele UGG dhe sneakers të zgjedhura me kujdes për përditshmëri komode dhe pamje të pastër. Porosit shpejt në WhatsApp dhe përfitoni 10% ulje shtesë me regjistrimin e email-it.
+        Modele UGG dhe sneakers të përzgjedhura me dizajn të pastër dhe komoditet maksimal. Porosit direkt në WhatsApp me kodin <strong>DELULU10</strong> për 10% ulje shtesë.
       </p>
-
-      <div class="hero-actions">
-        <a href="#catalog" class="btn-primary">Shfleto Koleksionin →</a>
-        <a href="#vip" class="btn-secondary">Merr 10% Ulje</a>
-      </div>
-
-      <div class="hero-highlights">
-        <div>
-          <strong>Porosi Direkte</strong>
-          <span>Konfirmim i shpejtë në WhatsApp</span>
-        </div>
-        <div>
-          <strong>Dërgesë Kudo</strong>
-          <span>Në të gjithë Shqipërinë</span>
-        </div>
-        <div>
-          <strong>10% Ulje Shtesë</strong>
-          <span>Me kodin DELULU10</span>
-        </div>
+      <div class="btn-group">
+        <button type="button" class="btn-dark" onclick="switchView('catalog')">Shiko të gjitha produktet →</button>
+        <button type="button" class="btn-outline" onclick="openFitFinder()">Gjej modelin tënd ✨</button>
       </div>
     </div>
 
-    <div class="hero-visual">
-      <div class="hero-frame main-frame">
-        <img src="Images1/ugglow1.jpeg" alt="UGG Low Brown Delulu Boutique">
-        <span class="frame-tag">UGG · Soft Edit</span>
+    <div class="hero-photo-box">
+      <div class="photo-card">
+        <img src="Images1/ugglow1.jpeg" alt="UGG Low Brown">
       </div>
-
-      <div class="hero-side-stack">
-        <div class="hero-frame side-frame">
-          <img src="Images1/dunk1.jpeg" alt="Nike Dunk White Delulu Boutique">
-          <span class="frame-tag">Sneakers · Daily Edit</span>
-        </div>
-        <div class="hero-frame side-frame">
-          <img src="Images1/ugg3.jpeg" alt="UGG Tazz Dark Brown Delulu Boutique">
-          <span class="frame-tag">Tazz · Cozy Edit</span>
-        </div>
+      <div class="photo-card">
+        <img src="Images1/dunk1.jpeg" alt="Nike Dunk White">
       </div>
     </div>
   </section>
 
-  <!-- CATEGORIES -->
-  <section class="container" id="categories">
-    <div class="section-head">
+  <!-- FEATURED 4 PRODUCTS ONLY (KEEPS HOME SHORT) -->
+  <section class="wrap">
+    <div class="head-row">
       <div>
-        <span class="kicker">Kategoritë Kryesore</span>
-        <h2>Zgjidh sipas ritmit tënd</h2>
+        <span class="eyebrow">Përzgjedhja e Javës</span>
+        <h2>Modelet më të kërkuara</h2>
+        <p>4 modele ikonike — kliko më poshtë për të hapur katalogun e plotë.</p>
       </div>
-      <p>Dy linja të pastra: ngrohtësi e butë me UGG dhe energji urbane me sneakers.</p>
+      <button type="button" class="btn-outline" onclick="switchView('catalog')">Shiko më shumë produkte (19) →</button>
     </div>
 
-    <div class="category-grid">
-      <article class="cat-card">
-        <div class="cat-thumb">
-          <img src="Images1/ugglow2.jpeg" alt="UGG Collection">
-        </div>
-        <div>
-          <h3>UGG Collection</h3>
-          <p>Silueta të ngrohta dhe të rehatshme për ditët e ftohta dhe veshjet e përditshme.</p>
-          <button type="button" class="btn-secondary" onclick="filterByCategory('uggs')">Shiko UGG →</button>
-        </div>
-      </article>
+    <div class="product-grid" id="featuredGrid"></div>
 
-      <article class="cat-card">
-        <div class="cat-thumb">
-          <img src="Images1/dunk2.jpeg" alt="Sneakers Collection">
-        </div>
-        <div>
-          <h3>Sneakers</h3>
-          <p>Modele të balancuara mes komoditetit dhe karakterit modern për çdo kombinim.</p>
-          <button type="button" class="btn-secondary" onclick="filterByCategory('sneakers')">Shiko Sneakers →</button>
-        </div>
-      </article>
+    <div class="view-more-bar">
+      <button type="button" class="btn-dark" onclick="switchView('catalog')">
+        Shiko më shumë produkte →
+      </button>
     </div>
   </section>
 
-  <!-- CATALOG -->
-  <section class="container" id="catalog">
-    <div class="section-head">
+  <!-- COMPACT 10% OFFER -->
+  <section class="offer-strip" id="offerSection">
+    <div class="offer-inner">
       <div>
-        <span class="kicker">Koleksioni i Plotë</span>
-        <h2>Të gjitha modelet</h2>
+        <span class="eyebrow" style="margin-bottom:6px;">Klubi Delulu</span>
+        <h3>Merr 10% ulje shtesë me kodin DELULU10</h3>
+        <p>Vendos email-in për ta aktivizuar automatikisht në checkout.</p>
       </div>
-      <p>Zgjidh masën, shiko detajet ose shto direkt në shportë për porosi në WhatsApp.</p>
+      <div>
+        <form class="offer-form" id="homeOfferForm">
+          <input type="email" id="homeOfferEmail" placeholder="Shkruaj email-in..." required>
+          <button type="submit" class="btn-dark">Aktivizo</button>
+        </form>
+        <div id="homeOfferMsg" style="font-size:12.5px; color:var(--rose-dark); margin-top:8px; font-weight:500;"></div>
+      </div>
     </div>
+  </section>
+</div>
 
-    <div class="catalog-toolbar">
-      <div class="filter-tabs" role="tablist">
-        <button type="button" class="tab-btn active" data-filter="all">Të gjitha (19)</button>
-        <button type="button" class="tab-btn" data-filter="uggs">UGG</button>
-        <button type="button" class="tab-btn" data-filter="sneakers">Sneakers</button>
-        <button type="button" class="tab-btn" data-filter="wishlist">Wishlist</button>
+<!-- ==================== VIEW 2: DEDICATED FULL CATALOG PAGE ==================== -->
+<div id="catalogView" class="view-section">
+  <div class="catalog-page-header">
+    <div class="catalog-page-inner">
+      <button type="button" class="back-btn" onclick="switchView('home')">← Kthehu në Kryefaqe</button>
+      <span class="eyebrow" style="margin-bottom:6px;">Katalogu i Plotë</span>
+      <h1 style="font-size:clamp(34px, 4vw, 52px);">Të gjitha produktet</h1>
+      <p style="font-size:13.5px; color:var(--muted); margin-top:6px;">
+        Filtro sipas kategorisë, ngjyrës ose çmimit dhe krahaso deri në 3 modele krah për krah.
+      </p>
+    </div>
+  </div>
+
+  <div class="wrap" style="padding-top:34px;">
+    <div class="catalog-controls">
+      <div class="filter-pills">
+        <button type="button" class="pill-filter active" data-cat="all">Të gjitha (19)</button>
+        <button type="button" class="pill-filter" data-cat="uggs">UGG</button>
+        <button type="button" class="pill-filter" data-cat="sneakers">Sneakers</button>
+        <button type="button" class="pill-filter" data-cat="wishlist">❤️ Wishlist</button>
       </div>
 
-      <div class="toolbar-right">
-        <input type="search" id="searchBox" class="input-minimal" placeholder="Kërko modelin..." aria-label="Kërko modelin">
-        <select id="sortBox" class="select-minimal" aria-label="Renditja">
-          <option value="default">Renditja: Të përzgjedhura</option>
-          <option value="price-low">Çmimi: Nga më i ulëti</option>
-          <option value="price-high">Çmimi: Nga më i larti</option>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <input type="search" id="catSearch" placeholder="Kërko model..." style="padding:9px 14px; border-radius:999px; border:1px solid var(--border); background:var(--surface); font-size:12.5px; outline:none;">
+        <select id="catSort" style="padding:9px 14px; border-radius:999px; border:1px solid var(--border); background:var(--surface); font-size:12.5px; outline:none;">
+          <option value="default">Renditja: Default</option>
+          <option value="price-low">Çmimi: Ulët → Lart</option>
+          <option value="price-high">Çmimi: Lart → Ulët</option>
           <option value="name">Emri: A–Z</option>
         </select>
       </div>
     </div>
 
-    <div class="grid-products" id="catalogGrid"></div>
-
-    <!-- RECENTLY VIEWED -->
-    <div class="recent-strip" id="recentSection" style="display:none;">
-      <div class="recent-header">
-        <h3>Të shikuara së fundmi</h3>
-        <button type="button" class="pill-btn" id="clearRecentBtn">Pastro historikun</button>
-      </div>
-      <div class="recent-grid" id="recentGrid"></div>
-    </div>
-  </section>
-
-  <!-- REVIEWS -->
-  <section class="editorial-band" id="reviews">
-    <div class="container">
-      <div class="section-head centered">
-        <span class="kicker">Përvoja e Klienteve</span>
-        <h2>Përshtypje nga komuniteti</h2>
-        <p>Detaje të thjeshta dhe komunikim i drejtpërdrejtë për çdo porosi.</p>
+    <!-- NEW FEATURE: COLOR SWATCH & MAX PRICE FILTER -->
+    <div class="advanced-bar">
+      <div class="color-dots">
+        <span style="font-size:12px; color:var(--muted); margin-right:4px;">Ngjyra:</span>
+        <button type="button" class="pill-filter active" style="padding:5px 11px; font-size:11px;" data-color="all">Të gjitha</button>
+        <button type="button" class="color-dot" data-color="brown" style="background:#6d4c3d;" title="Kafe"></button>
+        <button type="button" class="color-dot" data-color="beige" style="background:#decbb7;" title="Bezhë / E bardhë"></button>
+        <button type="button" class="color-dot" data-color="black" style="background:#1c1c1e;" title="E zezë"></button>
+        <button type="button" class="color-dot" data-color="pink" style="background:#e6a4b4;" title="Rozë / Bordo"></button>
+        <button type="button" class="color-dot" data-color="blue" style="background:#4a6fa5;" title="Blu"></button>
       </div>
 
-      <div class="reviews-three">
-        <article class="quote-card">
-          <div class="quote-stars">★★★★★</div>
-          <p>“Shumë të bukura! Modeli ishte tamam siç e prisja. Më pëlqeu shumë dhe komunikimi ishte shumë i lehtë.”</p>
-          <strong>Kliente e Delulu</strong>
-          <span>Porosi e verifikuar</span>
-        </article>
-
-        <article class="quote-card">
-          <div class="quote-stars">★★★★★</div>
-          <p>“Më në fund gjeta modelin që kërkoja. Procesi i porosisë ishte i thjeshtë dhe i shpejtë.”</p>
-          <strong>Kliente e Delulu</strong>
-          <span>Porosi e verifikuar</span>
-        </article>
-
-        <article class="quote-card">
-          <div class="quote-stars">★★★★★</div>
-          <p>“UGG-t janë shumë cute! Do të porosisja përsëri. Ka disa modele shumë të bukura për të zgjedhur.”</p>
-          <strong>Kliente e Delulu</strong>
-          <span>Porosi e verifikuar</span>
-        </article>
+      <div class="price-range-box">
+        <label for="maxPriceRange">Çmimi max: <strong id="maxPriceLabel">5.000 Lekë</strong></label>
+        <input type="range" id="maxPriceRange" min="2900" max="5000" step="100" value="5000">
       </div>
     </div>
-  </section>
 
-  <!-- VIP EMAIL OFFER -->
-  <section class="container" id="vip">
-    <div class="vip-card">
-      <div>
-        <span class="kicker" style="color:var(--champagne);">Ofertë Ekskluzive</span>
-        <h2>10% ulje shtesë për porosinë tënde</h2>
-        <p>
-          Shkruaj email-in tënd për të aktivizuar kodin <strong>DELULU10</strong>. Kodi aplikohet automatikisht në checkout dhe mund ta kopjosh me një klikim.
-        </p>
-      </div>
-
-      <div>
-        <form class="vip-form" id="vipForm">
-          <input type="email" id="vipEmail" placeholder="emri@shembull.com" required>
-          <button type="submit" class="vip-btn">Aktivizo 10%</button>
-        </form>
-        <div class="vip-result" id="vipResult"></div>
-      </div>
-    </div>
-  </section>
-</main>
+    <div class="product-grid" id="fullCatalogGrid"></div>
+  </div>
+</div>
 
 <footer>
-  <div class="footer-inner">
-    <div>
-      <div class="brand-logo" style="color:#fff;">delulu<em>.</em></div>
-      <p>
-        Your style, your rules. Koleksion i kuruar UGG dhe sneakers me porosi të drejtpërdrejtë në WhatsApp.
-      </p>
-    </div>
-
-    <div class="footer-col">
-      <h4>Navigim</h4>
-      <a href="#top">Kryefaqja</a>
-      <a href="#categories">Kategoritë</a>
-      <a href="#catalog">Koleksioni</a>
-      <button type="button" id="footerSizeBtn">Udhëzuesi i Masave</button>
-    </div>
-
-    <div class="footer-col">
-      <h4>Kontakt</h4>
-      <a href="https://www.instagram.com/delulu_boutique_al/" target="_blank" rel="noopener">Instagram @delulu_boutique_al</a>
-      <a href="https://wa.me/18194867799" target="_blank" rel="noopener">WhatsApp +1 (819) 486-7799</a>
+  <div class="footer-row">
+    <div class="logo">delulu<span>.</span></div>
+    <div class="footer-links">
+      <button type="button" onclick="switchView('home')">Kryefaqja</button>
+      <button type="button" onclick="switchView('catalog')">Koleksioni</button>
+      <button type="button" onclick="openSizeModal()">Udhëzuesi i Masave</button>
+      <a href="https://www.instagram.com/delulu_boutique_al/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/18194867799" target="_blank" rel="noopener">WhatsApp</a>
     </div>
   </div>
-
-  <div class="footer-bottom">
-    © <span id="yearNow"></span> Delulu Boutique. Të gjitha të drejtat e rezervuara.
-  </div>
+  <div class="copy-line">© <span id="yearTxt"></span> Delulu Boutique. Të gjitha të drejtat e rezervuara.</div>
 </footer>
 
-<!-- BACKDROP -->
-<div class="backdrop" id="backdrop"></div>
+<!-- COMPARE FLOATING DOCK -->
+<div class="compare-dock" id="compareDock">
+  <span id="compareCountText">0 modele për krahasim</span>
+  <button type="button" class="btn-outline" style="padding:6px 14px; font-size:11px;" onclick="openCompareModal()">Krahaso tani</button>
+  <button type="button" style="background:none; border:none; color:#d8c8c2; font-size:12px;" onclick="clearCompare()">Pastro</button>
+</div>
 
-<!-- CART DRAWER -->
-<aside class="drawer" id="cartDrawer" aria-label="Shporta">
-  <div class="drawer-top">
-    <h2>Shporta ime</h2>
-    <button type="button" class="x-btn" id="closeCartBtn" aria-label="Mbyll shportën">×</button>
+<!-- OVERLAY & CART DRAWER -->
+<div class="overlay" id="overlay" onclick="closePanels()"></div>
+
+<aside class="cart-panel" id="cartPanel">
+  <div class="panel-head">
+    <h3 style="font-size:26px;">Shporta ime</h3>
+    <button type="button" class="close-x" onclick="closePanels()">×</button>
   </div>
-
-  <div class="drawer-body" id="cartItemsBox"></div>
-
-  <div class="drawer-foot">
-    <div class="total-line">
+  <div class="panel-body" id="cartList"></div>
+  <div class="panel-foot">
+    <div style="display:flex; justify-content:space-between; font-weight:600; font-size:15px; margin-bottom:12px;">
       <span>Nëntotali</span>
-      <span id="cartSubtotalText">0 Lekë</span>
+      <span id="cartSub">0 Lekë</span>
     </div>
-    <p style="font-size:11.5px; color:var(--ink-muted); margin-bottom:14px;">
-      Kostoja e transportit, nëse aplikohet, konfirmohet gjatë porosisë në WhatsApp.
-    </p>
-    <button type="button" class="btn-primary" id="openCheckoutBtn" style="width:100%;">
+    <button type="button" class="btn-dark" id="goCheckoutBtn" style="width:100%;" onclick="openCheckout()">
       Vazhdo me Porosinë →
     </button>
   </div>
 </aside>
 
 <!-- CHECKOUT MODAL -->
-<div class="modal-wrap" id="checkoutModal">
-  <div class="modal-panel">
-    <button type="button" class="x-btn" id="closeCheckoutBtn" style="position:absolute; right:20px; top:20px;">×</button>
-    <h2>Përfundo porosinë</h2>
-    <p class="modal-sub">Plotëso të dhënat e dërgesës për të dërguar porosinë direkt në WhatsApp.</p>
+<div class="modal-box" id="checkoutBox">
+  <div class="modal-card">
+    <button type="button" class="close-x" style="position:absolute; right:18px; top:18px;" onclick="closePanels()">×</button>
+    <h2 style="font-size:30px; margin-bottom:4px;">Përfundo porosinë</h2>
+    <p style="font-size:12.5px; color:var(--muted); margin-bottom:18px;">Dërgo porosinë direkt në WhatsApp.</p>
 
-    <form id="checkoutForm">
-      <div class="field">
-        <label for="cName">Emri dhe mbiemri</label>
-        <input type="text" id="cName" required placeholder="Emri yt">
+    <form id="orderForm">
+      <div class="form-row">
+        <label for="fName">Emri dhe mbiemri</label>
+        <input type="text" id="fName" required placeholder="Emri yt">
       </div>
-
-      <div class="field">
-        <label for="cPhone">Numri i telefonit</label>
-        <input type="tel" id="cPhone" required placeholder="06X XX XX XXX">
+      <div class="form-row">
+        <label for="fPhone">Numri i telefonit</label>
+        <input type="tel" id="fPhone" required placeholder="06X XX XX XXX">
       </div>
-
-      <div class="field">
-        <label for="cAddress">Adresa e dërgesës</label>
-        <textarea id="cAddress" required placeholder="Qyteti, rruga dhe detajet e adresës"></textarea>
+      <div class="form-row">
+        <label for="fAddress">Adresa e dërgesës</label>
+        <textarea id="fAddress" rows="2" required placeholder="Qyteti, rruga dhe adresa"></textarea>
       </div>
-
-      <div class="field">
-        <label for="cPromo">Kodi i zbritjes (opsionale)</label>
+      <div class="form-row">
+        <label for="fCode">Kodi i uljes (opsionale)</label>
         <div style="display:flex; gap:8px;">
-          <input type="text" id="cPromo" placeholder="p.sh. DELULU10" style="text-transform:uppercase;">
-          <button type="button" class="btn-secondary" id="applyCodeBtn" style="padding:10px 18px;">Apliko</button>
+          <input type="text" id="fCode" placeholder="DELULU10" style="text-transform:uppercase;">
+          <button type="button" class="btn-outline" style="padding:9px 14px;" onclick="applyPromo()">Apliko</button>
         </div>
-        <div id="codeMsg" style="font-size:12px; margin-top:6px; font-weight:600;"></div>
+        <div id="fCodeNote" style="font-size:11.5px; margin-top:5px;"></div>
       </div>
 
-      <div class="summary-box">
-        <div class="summary-row">
+      <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:12px 14px; margin:14px 0; font-size:13px;">
+        <div style="display:flex; justify-content:space-between; color:var(--muted); margin-bottom:5px;">
           <span>Nëntotali</span>
-          <span id="sumSub">0 Lekë</span>
+          <span id="chkSub">0 Lekë</span>
         </div>
-        <div class="summary-row disc" id="sumDiscRow" style="display:none;">
-          <span>Ulja 10% (<span id="sumCodeText"></span>)</span>
-          <span id="sumDiscVal">-0 Lekë</span>
+        <div id="chkDiscRow" style="display:none; justify-content:space-between; color:var(--rose-dark); font-weight:600; margin-bottom:5px;">
+          <span>Ulja (10%)</span>
+          <span id="chkDisc">-0 Lekë</span>
         </div>
-        <div class="summary-row grand">
+        <div style="display:flex; justify-content:space-between; font-weight:600; font-size:15px; border-top:1px dashed var(--border); padding-top:7px;">
           <span>Totali</span>
-          <span id="sumTotal">0 Lekë</span>
+          <span id="chkFinal">0 Lekë</span>
         </div>
       </div>
 
-      <div class="field">
-        <label for="cNotes">Shënime shtesë (opsionale)</label>
-        <textarea id="cNotes" placeholder="Orari i preferuar ose shënime për porosinë..."></textarea>
+      <div class="form-row">
+        <label for="fNotes">Shënime (opsionale)</label>
+        <textarea id="fNotes" rows="2" placeholder="Shënime për porosinë..."></textarea>
       </div>
 
-      <button type="submit" class="btn-primary" style="width:100%;">
-        Dërgo Porosinë në WhatsApp →
-      </button>
+      <button type="submit" class="btn-dark" style="width:100%;">Dërgo në WhatsApp →</button>
     </form>
   </div>
 </div>
 
-<!-- QUICK VIEW MODAL -->
-<div class="modal-wrap" id="quickViewModal">
-  <div class="modal-panel">
-    <button type="button" class="x-btn" id="closeQvBtn" style="position:absolute; right:20px; top:20px;">×</button>
-    <div id="qvContent"></div>
-  </div>
-</div>
-
-<!-- SIZE GUIDE MODAL -->
-<div class="modal-wrap" id="sizeGuideModal">
-  <div class="modal-panel">
-    <button type="button" class="x-btn" id="closeSizeGuideBtn" style="position:absolute; right:20px; top:20px;">×</button>
-    <h2>Udhëzuesi i Masave</h2>
-    <p class="modal-sub">Referencë e shpejtë EU / gjatësi e përafërt e këmbës (cm) për modele UGG dhe sneakers.</p>
-
-    <table class="size-table">
+<!-- SIZE GUIDE MODAL (OPENED FROM PRODUCT CARDS OR FOOTER, NOT TOP BAR) -->
+<div class="modal-box" id="sizeModal">
+  <div class="modal-card">
+    <button type="button" class="close-x" style="position:absolute; right:18px; top:18px;" onclick="closePanels()">×</button>
+    <h2 style="font-size:28px; margin-bottom:4px;">Udhëzuesi i Masave</h2>
+    <p style="font-size:12.5px; color:var(--muted); margin-bottom:12px;">Tabela e përmasave EU dhe gjatësia e këmbës në cm.</p>
+    <table class="size-tbl">
       <thead>
-        <tr>
-          <th>Masa EU</th>
-          <th>Gjatësia (cm)</th>
-          <th>Këshillë</th>
-        </tr>
+        <tr><th>Masa EU</th><th>Gjatësia (cm)</th><th>Shënim</th></tr>
       </thead>
       <tbody>
-        <tr><td>36</td><td>23.0 cm</td><td>Për këmbë të ngushtë / standarde</td></tr>
+        <tr><td>36</td><td>23.0 cm</td><td>Standarde</td></tr>
         <tr><td>37</td><td>23.5 cm</td><td>Masa më e kërkuar</td></tr>
         <tr><td>38</td><td>24.0 cm</td><td>Komoditet i balancuar</td></tr>
-        <tr><td>39</td><td>24.5 cm</td><td>Rekomandohet për çorape të trasha UGG</td></tr>
-        <tr><td>40</td><td>25.0 cm</td><td>Hapësirë e lirë në gishtat</td></tr>
-        <tr><td>41</td><td>25.5 cm</td><td>Për hap më të gjerë</td></tr>
+        <tr><td>39</td><td>24.5 cm</td><td>Ideale me çorape të trasha UGG</td></tr>
+        <tr><td>40</td><td>25.0 cm</td><td>Hapësirë e rehatshme</td></tr>
+        <tr><td>41</td><td>25.5 cm</td><td>Për këmbë më të gjerë</td></tr>
       </tbody>
     </table>
   </div>
 </div>
 
-<div class="toast-msg" id="toastEl"></div>
+<!-- NEW FEATURE: FIT FINDER MODAL -->
+<div class="modal-box" id="fitFinderModal">
+  <div class="modal-card">
+    <button type="button" class="close-x" style="position:absolute; right:18px; top:18px;" onclick="closePanels()">×</button>
+    <span class="eyebrow" style="margin-bottom:6px;">Stilist Personal</span>
+    <h2 style="font-size:30px; margin-bottom:6px;">Gjej palën tënde ideale</h2>
+    <p style="font-size:13px; color:var(--muted); margin-bottom:16px;">Zgjidh stilin dhe tonin e preferuar për rekomandim të menjëhershëm.</p>
+
+    <div class="form-row">
+      <label>1. Çfarë po kërkon sot?</label>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+        <button type="button" class="quiz-option selected" data-qcat="uggs" onclick="selectQuizCat(this)">Ngrohtësi & Komoditet (UGG)</button>
+        <button type="button" class="quiz-option" data-qcat="sneakers" onclick="selectQuizCat(this)">Energji & Përditshmëri (Sneakers)</button>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <label>2. Cili ton të përfaqëson më shumë?</label>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+        <button type="button" class="quiz-option selected" data-qcol="neutral" onclick="selectQuizCol(this)">Nuanca të ngrohta (Kafe / Bezhë)</button>
+        <button type="button" class="quiz-option" data-qcol="bold" onclick="selectQuizCol(this)">Nuanca me karakter (E zezë / Rozë / Blu)</button>
+      </div>
+    </div>
+
+    <div id="fitResults" style="margin-top:16px;"></div>
+  </div>
+</div>
+
+<!-- NEW FEATURE: COMPARE MODAL -->
+<div class="modal-box" id="compareModal">
+  <div class="modal-card" style="width:min(680px, 100%);">
+    <button type="button" class="close-x" style="position:absolute; right:18px; top:18px;" onclick="closePanels()">×</button>
+    <h2 style="font-size:28px; margin-bottom:4px;">Krahasimi i Modeleve</h2>
+    <p style="font-size:12.5px; color:var(--muted);">Krahaso çmimet, kursimin dhe stilin e modeleve të zgjedhura.</p>
+    <div class="compare-grid" id="compareContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
 
 <script>
 const products = [
-  { id: 1, name: "UGG Low Brown", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/ugglow1.jpeg", badge: "Atelier Edit" },
-  { id: 2, name: "UGG Low Dark Brown", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/ugglow2.jpeg", badge: "Atelier Edit" },
-  { id: 3, name: "UGG Low Beige", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/ugglow3.jpeg", badge: "Soft Tone" },
-  { id: 4, name: "Nike Dunk Burgundy", category: "sneakers", price: 3900, oldPrice: 9000, image: "Images1/dunk2.jpeg", badge: "Street Edit" },
-  { id: 5, name: "Adidas Spezial Brown", category: "sneakers", price: 4900, oldPrice: 9000, image: "Images1/adidas2.jpeg", badge: "Classic" },
-  { id: 6, name: "Jordan 1 Black", category: "sneakers", price: 3900, oldPrice: 9000, image: "Images1/Jordan2.jpeg", badge: "Iconic" },
-  { id: 7, name: "UGG Tazz Dark Brown", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/ugg3.jpeg", badge: "Bestseller" },
-  { id: 8, name: "New Balance 1", category: "sneakers", price: 4500, oldPrice: 13000, image: "Images1/newbalance2.jpeg", badge: "Daily Pair" },
-  { id: 9, name: "Nike AF1", category: "sneakers", price: 2900, oldPrice: 6500, image: "Images1/nikeaf1.jpeg", badge: "Essential" },
-  { id: 10, name: "Adidas Spezial Dark Blue", category: "sneakers", price: 4900, oldPrice: 9000, image: "Images1/adidas1.jpeg", badge: "Classic" },
-  { id: 11, name: "UGG Beige", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/uggll1.jpeg", badge: "Soft Tone" },
-  { id: 12, name: "Nike Dunk White", category: "sneakers", price: 3900, oldPrice: 9000, image: "Images1/dunk1.jpeg", badge: "Clean Edit" },
-  { id: 13, name: "Jordan 1 Sky Blue", category: "sneakers", price: 3900, oldPrice: 9000, image: "Images1/Jordan1.jpeg", badge: "Fresh Pick" },
-  { id: 14, name: "UGG Tazz Dark Brown", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/ugg1.jpeg", badge: "Cozy Edit" },
-  { id: 15, name: "Adidas Spezial Red", category: "sneakers", price: 4900, oldPrice: 9000, image: "Images1/adidas3.jpeg", badge: "Statement" },
-  { id: 16, name: "UGG Brown", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/uggll2.jpeg", badge: "Warm Tone" },
-  { id: 17, name: "UGG Tazz Black", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/ugg2.jpeg", badge: "Noir Edit" },
-  { id: 18, name: "Nike Dunk Pink", category: "sneakers", price: 3900, oldPrice: 9000, image: "Images1/dunk3.jpeg", badge: "Blush Edit" },
-  { id: 19, name: "UGG Tazz Brown", category: "uggs", price: 3000, oldPrice: 6500, image: "Images1/ugg4.jpeg", badge: "Bestseller" }
+  { id: 1, name: "UGG Low Brown", category: "uggs", color: "brown", price: 3000, oldPrice: 6500, image: "Images1/ugglow1.jpeg", badge: "Bestseller" },
+  { id: 2, name: "UGG Low Dark Brown", category: "uggs", color: "brown", price: 3000, oldPrice: 6500, image: "Images1/ugglow2.jpeg", badge: "Cozy" },
+  { id: 3, name: "UGG Low Beige", category: "uggs", color: "beige", price: 3000, oldPrice: 6500, image: "Images1/ugglow3.jpeg", badge: "Soft Tone" },
+  { id: 4, name: "Nike Dunk Burgundy", category: "sneakers", color: "pink", price: 3900, oldPrice: 9000, image: "Images1/dunk2.jpeg", badge: "Limited" },
+  { id: 5, name: "Adidas Spezial Brown", category: "sneakers", color: "brown", price: 4900, oldPrice: 9000, image: "Images1/adidas2.jpeg", badge: "Classic" },
+  { id: 6, name: "Jordan 1 Black", category: "sneakers", color: "black", price: 3900, oldPrice: 9000, image: "Images1/Jordan2.jpeg", badge: "Iconic" },
+  { id: 7, name: "UGG Tazz Dark Brown", category: "uggs", color: "brown", price: 3000, oldPrice: 6500, image: "Images1/ugg3.jpeg", badge: "Trending" },
+  { id: 8, name: "New Balance 1", category: "sneakers", color: "beige", price: 4500, oldPrice: 13000, image: "Images1/newbalance2.jpeg", badge: "Comfort" },
+  { id: 9, name: "Nike AF1", category: "sneakers", color: "beige", price: 2900, oldPrice: 6500, image: "Images1/nikeaf1.jpeg", badge: "Essential" },
+  { id: 10, name: "Adidas Spezial Dark Blue", category: "sneakers", color: "blue", price: 4900, oldPrice: 9000, image: "Images1/adidas1.jpeg", badge: "Classic" },
+  { id: 11, name: "UGG Beige", category: "uggs", color: "beige", price: 3000, oldPrice: 6500, image: "Images1/uggll1.jpeg", badge: "Soft Tone" },
+  { id: 12, name: "Nike Dunk White", category: "sneakers", color: "beige", price: 3900, oldPrice: 9000, image: "Images1/dunk1.jpeg", badge: "Clean" },
+  { id: 13, name: "Jordan 1 Sky Blue", category: "sneakers", color: "blue", price: 3900, oldPrice: 9000, image: "Images1/Jordan1.jpeg", badge: "Fresh" },
+  { id: 14, name: "UGG Tazz Dark Brown", category: "uggs", color: "brown", price: 3000, oldPrice: 6500, image: "Images1/ugg1.jpeg", badge: "Cozy" },
+  { id: 15, name: "Adidas Spezial Red", category: "sneakers", color: "pink", price: 4900, oldPrice: 9000, image: "Images1/adidas3.jpeg", badge: "Statement" },
+  { id: 16, name: "UGG Brown", category: "uggs", color: "brown", price: 3000, oldPrice: 6500, image: "Images1/uggll2.jpeg", badge: "Warm" },
+  { id: 17, name: "UGG Tazz Black", category: "uggs", color: "black", price: 3000, oldPrice: 6500, image: "Images1/ugg2.jpeg", badge: "Noir" },
+  { id: 18, name: "Nike Dunk Pink", category: "sneakers", color: "pink", price: 3900, oldPrice: 9000, image: "Images1/dunk3.jpeg", badge: "Blush" },
+  { id: 19, name: "UGG Tazz Brown", category: "uggs", color: "brown", price: 3000, oldPrice: 6500, image: "Images1/ugg4.jpeg", badge: "Bestseller" }
 ];
 
-const sizesList = [36, 37, 38, 39, 40, 41];
+const sizes = [36, 37, 38, 39, 40, 41];
+const featuredIds = [1, 12, 7, 18];
 
-let activeFilter = "all";
-let cart = JSON.parse(localStorage.getItem("delulu_cart_v2") || "[]");
-let wishlist = JSON.parse(localStorage.getItem("delulu_wish_v2") || "[]");
-let recentlyViewed = JSON.parse(localStorage.getItem("delulu_recent_v2") || "[]");
+let cart = [];
+let wishlist = [];
+let compareList = [];
+let catFilter = "all";
+let colorFilter = "all";
+let maxPriceFilter = 5000;
+let promoRate = 0;
+let promoText = "";
 
-let discountRate = 0;
-let activePromoCode = "";
+let quizCat = "uggs";
+let quizCol = "neutral";
 
-const catalogGrid = document.getElementById("catalogGrid");
-const searchBox = document.getElementById("searchBox");
-const sortBox = document.getElementById("sortBox");
-const backdrop = document.getElementById("backdrop");
-const cartDrawer = document.getElementById("cartDrawer");
-const checkoutModal = document.getElementById("checkoutModal");
-const quickViewModal = document.getElementById("quickViewModal");
-const sizeGuideModal = document.getElementById("sizeGuideModal");
-
-function money(val) {
-  return val.toLocaleString("sq-AL") + " Lekë";
+function formatLek(n) {
+  return n.toLocaleString("sq-AL") + " Lekë";
 }
 
-function catLabel(cat) {
-  return cat === "uggs" ? "UGG Collection" : "Sneakers";
-}
-
-function saveState() {
-  localStorage.setItem("delulu_cart_v2", JSON.stringify(cart));
-  localStorage.setItem("delulu_wish_v2", JSON.stringify(wishlist));
-  localStorage.setItem("delulu_recent_v2", JSON.stringify(recentlyViewed));
-}
-
-function showToast(msg) {
-  const el = document.getElementById("toastEl");
+function toast(msg) {
+  const el = document.getElementById("toast");
   el.textContent = msg;
   el.classList.add("show");
-  clearTimeout(window.toastTimer);
-  window.toastTimer = setTimeout(() => el.classList.remove("show"), 2500);
+  clearTimeout(window.tId);
+  window.tId = setTimeout(() => el.classList.remove("show"), 2400);
 }
 
-function renderCatalog() {
-  const q = searchBox.value.trim().toLowerCase();
-  let items = [...products];
+/* VIEW SWITCHER (SHORT HOME vs SEPARATE CATALOG VIEW) */
+function switchView(view) {
+  document.getElementById("homeView").classList.toggle("active", view === "home");
+  document.getElementById("catalogView").classList.toggle("active", view === "catalog");
+  document.getElementById("navHome").classList.toggle("active-nav", view === "home");
+  document.getElementById("navCatalog").classList.toggle("active-nav", view === "catalog");
+  document.getElementById("navLinks").classList.remove("open");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (view === "catalog") renderFullCatalog();
+}
 
-  if (activeFilter === "uggs" || activeFilter === "sneakers") {
-    items = items.filter(p => p.category === activeFilter);
-  } else if (activeFilter === "wishlist") {
-    items = items.filter(p => wishlist.includes(p.id));
+function openCatalogWithFilter(filter) {
+  catFilter = filter;
+  document.querySelectorAll(".pill-filter[data-cat]").forEach(b => {
+    b.classList.toggle("active", b.dataset.cat === filter);
+  });
+  switchView("catalog");
+}
+
+function buildCardHTML(p, prefix) {
+  const liked = wishlist.includes(p.id);
+  const compared = compareList.includes(p.id);
+  return `
+    <article class="p-card">
+      <div class="p-media">
+        <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/600x800/f5ece8/1e1817?text=Delulu';">
+        <span class="p-tag">${p.badge}</span>
+        <div class="p-tools">
+          <button type="button" class="tool-circle ${liked ? "active-tool" : ""}" onclick="toggleWish(${p.id})" title="Wishlist">${liked ? "♥" : "♡"}</button>
+          <button type="button" class="tool-circle ${compared ? "active-tool" : ""}" onclick="toggleCompare(${p.id})" title="Krahaso">⇄</button>
+        </div>
+      </div>
+      <div class="p-info">
+        <div class="p-meta-line">
+          <span class="p-cat">${p.category === "uggs" ? "UGG" : "Sneakers"}</span>
+          <button type="button" class="size-guide-link" onclick="openSizeModal()">Udhëzues masash</button>
+        </div>
+        <h3 class="p-name">${p.name}</h3>
+        <div class="p-price-line">
+          <span class="p-now">${formatLek(p.price)}</span>
+          <span class="p-was">${formatLek(p.oldPrice)}</span>
+        </div>
+        <div class="p-buy-row">
+          <select class="p-size" id="${prefix}-size-${p.id}">
+            <option value="">Masa</option>
+            ${sizes.map(s => `<option value="${s}">${s}</option>`).join("")}
+          </select>
+          <button type="button" class="p-add" onclick="addCart(${p.id}, '${prefix}')">Shto</button>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+function renderFeatured() {
+  const list = products.filter(p => featuredIds.includes(p.id));
+  document.getElementById("featuredGrid").innerHTML = list.map(p => buildCardHTML(p, "feat")).join("");
+}
+
+function renderFullCatalog() {
+  const q = document.getElementById("catSearch").value.trim().toLowerCase();
+  const sort = document.getElementById("catSort").value;
+
+  let list = [...products];
+  if (catFilter === "uggs" || catFilter === "sneakers") {
+    list = list.filter(p => p.category === catFilter);
+  } else if (catFilter === "wishlist") {
+    list = list.filter(p => wishlist.includes(p.id));
   }
+
+  if (colorFilter !== "all") {
+    list = list.filter(p => p.color === colorFilter);
+  }
+
+  list = list.filter(p => p.price <= maxPriceFilter);
 
   if (q) {
-    items = items.filter(p =>
-      p.name.toLowerCase().includes(q) ||
-      catLabel(p.category).toLowerCase().includes(q) ||
-      p.badge.toLowerCase().includes(q)
-    );
+    list = list.filter(p => p.name.toLowerCase().includes(q));
   }
 
-  if (sortBox.value === "price-low") items.sort((a, b) => a.price - b.price);
-  else if (sortBox.value === "price-high") items.sort((a, b) => b.price - a.price);
-  else if (sortBox.value === "name") items.sort((a, b) => a.name.localeCompare(b.name));
+  if (sort === "price-low") list.sort((a, b) => a.price - b.price);
+  else if (sort === "price-high") list.sort((a, b) => b.price - a.price);
+  else if (sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
 
-  document.getElementById("wishCount").textContent = wishlist.length;
-
-  if (!items.length) {
-    catalogGrid.innerHTML = `
-      <div class="empty-state">
-        <h3>Nuk u gjet asnjë model</h3>
-        <p style="margin-top:6px;">Provo një fjalë kyçe tjetër ose kaloni te „Të gjitha”.</p>
-      </div>
-    `;
+  const grid = document.getElementById("fullCatalogGrid");
+  if (!list.length) {
+    grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:48px 16px; color:var(--muted);">Nuk u gjet asnjë model me këto filtra.</div>`;
     return;
   }
-
-  catalogGrid.innerHTML = items.map(p => {
-    const isSaved = wishlist.includes(p.id);
-    return `
-      <article class="card-item">
-        <div class="card-media">
-          <img
-            src="${p.image}"
-            alt="${p.name}"
-            loading="lazy"
-            onclick="openQuickView(${p.id})"
-            style="cursor:pointer;"
-            onerror="this.onerror=null;this.src='https://placehold.co/600x800/f3e7e2/231918?text=Delulu+Boutique';"
-          >
-          <span class="card-badge">${p.badge}</span>
-          <div class="card-actions-top">
-            <button type="button" class="mini-round ${isSaved ? "saved" : ""}" onclick="toggleSave(${p.id})" title="Ruaj në wishlist">
-              ${isSaved ? "♥" : "♡"}
-            </button>
-            <button type="button" class="mini-round" onclick="openQuickView(${p.id})" title="Shiko shpejt">
-              👁
-            </button>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <div class="card-cat">${catLabel(p.category)}</div>
-          <h3 class="card-title" onclick="openQuickView(${p.id})" style="cursor:pointer;">${p.name}</h3>
-
-          <div class="card-prices">
-            <span class="price-current">${money(p.price)}</span>
-            <span class="price-before">${money(p.oldPrice)}</span>
-          </div>
-
-          <div class="card-controls">
-            <select class="select-size" id="cardSize-${p.id}" aria-label="Masa për ${p.name}">
-              <option value="">Masa</option>
-              ${sizesList.map(s => `<option value="${s}">${s}</option>`).join("")}
-            </select>
-            <button type="button" class="add-btn" onclick="addProductFromCard(${p.id})">Shto</button>
-          </div>
-        </div>
-      </article>
-    `;
-  }).join("");
+  grid.innerHTML = list.map(p => buildCardHTML(p, "full")).join("");
 }
 
-function renderRecent() {
-  const section = document.getElementById("recentSection");
-  const grid = document.getElementById("recentGrid");
-  if (!recentlyViewed.length) {
-    section.style.display = "none";
-    return;
-  }
-  section.style.display = "block";
-  const list = recentlyViewed
-    .map(id => products.find(p => p.id === id))
-    .filter(Boolean)
-    .slice(0, 6);
-
-  grid.innerHTML = list.map(p => `
-    <div class="recent-card" onclick="openQuickView(${p.id})">
-      <img src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='https://placehold.co/120x150/f3e7e2/231918?text=Delulu';">
-      <div>
-        <strong>${p.name}</strong>
-        <span>${money(p.price)}</span>
-      </div>
-    </div>
-  `).join("");
-}
-
-function recordView(id) {
-  recentlyViewed = [id, ...recentlyViewed.filter(x => x !== id)].slice(0, 8);
-  saveState();
-  renderRecent();
-}
-
-function openQuickView(id) {
-  const p = products.find(item => item.id === id);
-  if (!p) return;
-  recordView(id);
-
-  document.getElementById("qvContent").innerHTML = `
-    <div class="qv-grid">
-      <div class="qv-img">
-        <img src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='https://placehold.co/400x540/f3e7e2/231918?text=Delulu';">
-      </div>
-      <div>
-        <span class="kicker" style="margin-bottom:6px;">${catLabel(p.category)}</span>
-        <h3 style="font-size:32px; line-height:1.1; margin-bottom:10px;">${p.name}</h3>
-        <div class="card-prices" style="margin-bottom:14px;">
-          <span class="price-current" style="font-size:17px;">${money(p.price)}</span>
-          <span class="price-before">${money(p.oldPrice)}</span>
-        </div>
-        <p style="font-size:13px; color:var(--ink-muted); line-height:1.65; margin-bottom:16px;">
-          Pjesë e koleksionit të kuruar Delulu Boutique. Zgjidh masën dhe shto në shportë për porosi të shpejtë në WhatsApp.
-        </p>
-        <div class="field">
-          <label for="qvSizeSelect">Zgjidh masën</label>
-          <select id="qvSizeSelect" class="select-size" style="width:100%;">
-            <option value="">Zgjidh masën</option>
-            ${sizesList.map(s => `<option value="${s}">Masa ${s}</option>`).join("")}
-          </select>
-        </div>
-        <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button type="button" class="btn-primary" style="flex:1;" onclick="addFromQuickView(${p.id})">Shto në Shportë</button>
-          <button type="button" class="btn-secondary" onclick="toggleSave(${p.id}); openQuickView(${p.id});">
-            ${wishlist.includes(p.id) ? "♥ Ruajtur" : "♡ Wishlist"}
-          </button>
-        </div>
-      </div>
-    </div>
-  `;
-
-  quickViewModal.classList.add("open");
-}
-
-function addFromQuickView(id) {
-  const sel = document.getElementById("qvSizeSelect");
-  if (!sel.value) {
-    showToast("Të lutem zgjidhni masën.");
-    sel.focus();
-    return;
-  }
-  insertCartItem(id, sel.value);
-  quickViewModal.classList.remove("open");
-  openCartDrawer();
-}
-
-function filterByCategory(cat) {
-  activeFilter = cat;
-  document.querySelectorAll(".tab-btn").forEach(b => {
-    b.classList.toggle("active", b.dataset.filter === cat);
-  });
-  renderCatalog();
-  document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
-}
-
-function toggleSave(id) {
+function toggleWish(id) {
   if (wishlist.includes(id)) {
     wishlist = wishlist.filter(x => x !== id);
-    showToast("U hoq nga wishlist.");
+    toast("U hoq nga wishlist.");
   } else {
     wishlist.push(id);
-    showToast("U shtua në wishlist.");
+    toast("U shtua në wishlist.");
   }
-  saveState();
-  renderCatalog();
+  document.getElementById("wishBadge").textContent = wishlist.length;
+  renderFeatured();
+  renderFullCatalog();
 }
 
-function addProductFromCard(id) {
-  const sel = document.getElementById(`cardSize-${id}`);
+/* COMPARE FEATURE */
+function toggleCompare(id) {
+  if (compareList.includes(id)) {
+    compareList = compareList.filter(x => x !== id);
+  } else {
+    if (compareList.length >= 3) {
+      toast("Mund të krahasoni maksimumi 3 modele.");
+      return;
+    }
+    compareList.push(id);
+    toast("U shtua për krahasim.");
+  }
+  updateCompareDock();
+  renderFeatured();
+  renderFullCatalog();
+}
+
+function updateCompareDock() {
+  const dock = document.getElementById("compareDock");
+  document.getElementById("compareCountText").textContent = `${compareList.length} modele për krahasim`;
+  dock.classList.toggle("visible", compareList.length > 0);
+}
+
+function clearCompare() {
+  compareList = [];
+  updateCompareDock();
+  renderFeatured();
+  renderFullCatalog();
+}
+
+function openCompareModal() {
+  const items = compareList.map(id => products.find(p => p.id === id)).filter(Boolean);
+  document.getElementById("compareContent").innerHTML = items.map(p => {
+    const savePct = Math.round(((p.oldPrice - p.price) / p.oldPrice) * 100);
+    return `
+      <div class="compare-col">
+        <img src="${p.image}" alt="${p.name}">
+        <strong style="display:block; font-size:14px; margin-bottom:4px;">${p.name}</strong>
+        <div style="color:var(--rose-dark); font-weight:600;">${formatLek(p.price)}</div>
+        <div style="color:var(--muted); font-size:11px; text-decoration:line-through;">${formatLek(p.oldPrice)}</div>
+        <div style="margin-top:6px; font-size:11.5px;">Kursim: <strong>${savePct}%</strong></div>
+        <div style="font-size:11.5px;">Stili: ${p.badge}</div>
+      </div>
+    `;
+  }).join("");
+  document.getElementById("compareModal").classList.add("open");
+}
+
+/* FIT FINDER QUIZ */
+function openFitFinder() {
+  renderQuizResults();
+  document.getElementById("fitFinderModal").classList.add("open");
+}
+
+function selectQuizCat(btn) {
+  quizCat = btn.dataset.qcat;
+  document.querySelectorAll("[data-qcat]").forEach(b => b.classList.remove("selected"));
+  btn.classList.add("selected");
+  renderQuizResults();
+}
+
+function selectQuizCol(btn) {
+  quizCol = btn.dataset.qcol;
+  document.querySelectorAll("[data-qcol]").forEach(b => b.classList.remove("selected"));
+  btn.classList.add("selected");
+  renderQuizResults();
+}
+
+function renderQuizResults() {
+  const matches = products.filter(p => {
+    const catOk = p.category === quizCat;
+    const colOk = quizCol === "neutral"
+      ? (p.color === "brown" || p.color === "beige")
+      : (p.color === "black" || p.color === "pink" || p.color === "blue");
+    return catOk && colOk;
+  }).slice(0, 3);
+
+  document.getElementById("fitResults").innerHTML = `
+    <div style="font-size:12px; font-weight:600; margin-bottom:8px;">Modelet e rekomanduara për ty:</div>
+    <div style="display:grid; grid-template-columns:repeat(${matches.length || 1}, 1fr); gap:10px;">
+      ${matches.map(m => `
+        <div style="border:1px solid var(--border); border-radius:10px; padding:8px; background:var(--bg); text-align:center;">
+          <img src="${m.image}" alt="${m.name}" style="width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:7px; margin-bottom:6px;">
+          <strong style="display:block; font-size:12px;">${m.name}</strong>
+          <span style="font-size:11.5px; color:var(--rose-dark); font-weight:600;">${formatLek(m.price)}</span>
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
+/* CART & CHECKOUT */
+function addCart(id, prefix) {
+  const sel = document.getElementById(`${prefix}-size-${id}`);
   if (!sel.value) {
-    showToast("Zgjidhni masën përpara se ta shtoni.");
+    toast("Zgjidh masën përpara se të shtosh.");
     sel.focus();
     return;
   }
-  recordView(id);
-  insertCartItem(id, sel.value);
+  const p = products.find(x => x.id === id);
+  const found = cart.find(x => x.id === id && x.size === sel.value);
+  if (found) found.qty += 1;
+  else cart.push({ id: p.id, name: p.name, price: p.price, image: p.image, size: sel.value, qty: 1 });
+
+  updateCart();
+  toast(`${p.name} (Masa ${sel.value}) u shtua.`);
 }
 
-function insertCartItem(id, size) {
-  const p = products.find(item => item.id === id);
-  const existing = cart.find(item => item.id === id && item.size === size);
-  if (existing) {
-    existing.qty += 1;
-  } else {
-    cart.push({ id: p.id, name: p.name, price: p.price, image: p.image, size, qty: 1 });
-  }
-  saveState();
-  refreshCartUI();
-  showToast(`${p.name} (Masa ${size}) u shtua në shportë.`);
-}
+function updateCart() {
+  const totalCount = cart.reduce((s, i) => s + i.qty, 0);
+  const sub = cart.reduce((s, i) => s + i.price * i.qty, 0);
+  document.getElementById("cartBadge").textContent = totalCount;
+  document.getElementById("cartSub").textContent = formatLek(sub);
 
-function changeItemQty(id, size, delta) {
-  const item = cart.find(x => x.id === id && x.size === size);
-  if (!item) return;
-  item.qty += delta;
-  if (item.qty <= 0) {
-    cart = cart.filter(x => !(x.id === id && x.size === size));
-  }
-  saveState();
-  refreshCartUI();
-}
-
-function removeItem(id, size) {
-  cart = cart.filter(x => !(x.id === id && x.size === size));
-  saveState();
-  refreshCartUI();
-  showToast("Artikulli u hoq nga shporta.");
-}
-
-function refreshCartUI() {
-  const totalQty = cart.reduce((acc, i) => acc + i.qty, 0);
-  const sub = cart.reduce((acc, i) => acc + i.price * i.qty, 0);
-
-  document.getElementById("cartCount").textContent = totalQty;
-  document.getElementById("cartSubtotalText").textContent = money(sub);
-
-  const box = document.getElementById("cartItemsBox");
+  const box = document.getElementById("cartList");
   if (!cart.length) {
-    box.innerHTML = `
-      <div style="text-align:center; padding:60px 14px; color:var(--ink-muted);">
-        <div style="font-size:30px; margin-bottom:10px;">🛍</div>
-        <h3 style="font-size:24px; color:var(--ink-main); margin-bottom:6px;">Shporta është bosh</h3>
-        <p style="font-size:13px;">Zgjidhni modelin dhe masën nga koleksioni.</p>
-      </div>
-    `;
+    box.innerHTML = `<p style="text-align:center; color:var(--muted); padding:48px 10px; font-size:13px;">Shporta është bosh.</p>`;
   } else {
-    box.innerHTML = cart.map(item => `
-      <div class="cart-row">
-        <img src="${item.image}" alt="${item.name}" onerror="this.onerror=null;this.src='https://placehold.co/150x190/f3e7e2/231918?text=Delulu';">
+    box.innerHTML = cart.map(i => `
+      <div class="c-item">
+        <img src="${i.image}" alt="${i.name}">
         <div>
-          <h4>${item.name}</h4>
-          <small>Masa: ${item.size} · ${money(item.price)}</small>
-          <div class="qty-box">
-            <button type="button" onclick="changeItemQty(${item.id}, '${item.size}', -1)">−</button>
-            <span style="font-size:12.5px; font-weight:600;">${item.qty}</span>
-            <button type="button" onclick="changeItemQty(${item.id}, '${item.size}', 1)">+</button>
+          <strong style="font-size:13px; display:block;">${i.name}</strong>
+          <span style="font-size:11.5px; color:var(--muted);">Masa: ${i.size} · ${formatLek(i.price)}</span>
+          <div class="qty-pill">
+            <button type="button" onclick="modQty(${i.id}, '${i.size}', -1)">−</button>
+            <span style="font-size:12px;">${i.qty}</span>
+            <button type="button" onclick="modQty(${i.id}, '${i.size}', 1)">+</button>
           </div>
-          <button type="button" class="remove-link" onclick="removeItem(${item.id}, '${item.size}')">Hiq</button>
         </div>
-        <div style="font-size:13.5px; font-weight:700; white-space:nowrap;">${money(item.price * item.qty)}</div>
+        <div style="font-size:13px; font-weight:600;">${formatLek(i.price * i.qty)}</div>
       </div>
     `).join("");
   }
-
-  const checkoutBtn = document.getElementById("openCheckoutBtn");
-  checkoutBtn.disabled = cart.length === 0;
-  checkoutBtn.style.opacity = cart.length === 0 ? "0.45" : "1";
-
-  refreshSummary();
+  document.getElementById("goCheckoutBtn").disabled = cart.length === 0;
+  refreshTotals();
 }
 
-function refreshSummary() {
-  const sub = cart.reduce((acc, i) => acc + i.price * i.qty, 0);
-  const disc = discountRate > 0 ? Math.round(sub * discountRate) : 0;
-  const total = sub - disc;
+function modQty(id, size, d) {
+  const it = cart.find(x => x.id === id && x.size === size);
+  if (!it) return;
+  it.qty += d;
+  if (it.qty <= 0) cart = cart.filter(x => !(x.id === id && x.size === size));
+  updateCart();
+}
 
-  document.getElementById("sumSub").textContent = money(sub);
-  const row = document.getElementById("sumDiscRow");
-  if (discountRate > 0) {
+function refreshTotals() {
+  const sub = cart.reduce((s, i) => s + i.price * i.qty, 0);
+  const disc = promoRate > 0 ? Math.round(sub * promoRate) : 0;
+  document.getElementById("chkSub").textContent = formatLek(sub);
+  const row = document.getElementById("chkDiscRow");
+  if (promoRate > 0) {
     row.style.display = "flex";
-    document.getElementById("sumCodeText").textContent = activePromoCode;
-    document.getElementById("sumDiscVal").textContent = "-" + money(disc);
+    document.getElementById("chkDisc").textContent = "-" + formatLek(disc);
   } else {
     row.style.display = "none";
   }
-  document.getElementById("sumTotal").textContent = money(total);
+  document.getElementById("chkFinal").textContent = formatLek(sub - disc);
 }
 
-function openCartDrawer() {
-  cartDrawer.classList.add("open");
-  backdrop.classList.add("open");
-  document.body.style.overflow = "hidden";
+function openCart() {
+  document.getElementById("cartPanel").classList.add("open");
+  document.getElementById("overlay").classList.add("open");
 }
 
-function closeAllDrawers() {
-  cartDrawer.classList.remove("open");
-  backdrop.classList.remove("open");
-  checkoutModal.classList.remove("open");
-  quickViewModal.classList.remove("open");
-  sizeGuideModal.classList.remove("open");
-  document.body.style.overflow = "";
+function openCheckout() {
+  if (!cart.length) return;
+  refreshTotals();
+  document.getElementById("checkoutBox").classList.add("open");
 }
 
-document.getElementById("openCartBtn").addEventListener("click", openCartDrawer);
-document.getElementById("closeCartBtn").addEventListener("click", closeAllDrawers);
-backdrop.addEventListener("click", closeAllDrawers);
+function openSizeModal() {
+  document.getElementById("sizeModal").classList.add("open");
+}
 
-document.getElementById("openWishlistFilter").addEventListener("click", () => {
-  filterByCategory("wishlist");
-});
+function closePanels() {
+  document.getElementById("cartPanel").classList.remove("open");
+  document.getElementById("overlay").classList.remove("open");
+  document.getElementById("checkoutBox").classList.remove("open");
+  document.getElementById("sizeModal").classList.remove("open");
+  document.getElementById("fitFinderModal").classList.remove("open");
+  document.getElementById("compareModal").classList.remove("open");
+}
 
-document.getElementById("openSizeGuide").addEventListener("click", () => {
-  sizeGuideModal.classList.add("open");
-});
-document.getElementById("footerSizeBtn").addEventListener("click", () => {
-  sizeGuideModal.classList.add("open");
-});
-document.getElementById("closeSizeGuideBtn").addEventListener("click", () => {
-  sizeGuideModal.classList.remove("open");
-});
-
-document.getElementById("closeQvBtn").addEventListener("click", () => {
-  quickViewModal.classList.remove("open");
-});
-
-document.getElementById("openCheckoutBtn").addEventListener("click", () => {
-  if (!cart.length) {
-    showToast("Shporta është bosh.");
-    return;
-  }
-  refreshSummary();
-  checkoutModal.classList.add("open");
-});
-
-document.getElementById("closeCheckoutBtn").addEventListener("click", () => {
-  checkoutModal.classList.remove("open");
-});
-
-[checkoutModal, quickViewModal, sizeGuideModal].forEach(m => {
-  m.addEventListener("click", e => {
-    if (e.target === m) m.classList.remove("open");
-  });
-});
-
-document.querySelectorAll(".tab-btn").forEach(btn => {
-  btn.addEventListener("click", () => {
-    activeFilter = btn.dataset.filter;
-    document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b === btn));
-    renderCatalog();
-  });
-});
-
-searchBox.addEventListener("input", renderCatalog);
-sortBox.addEventListener("change", renderCatalog);
-
-document.getElementById("clearRecentBtn").addEventListener("click", () => {
-  recentlyViewed = [];
-  saveState();
-  renderRecent();
-});
-
-document.getElementById("menuToggleBtn").addEventListener("click", () => {
-  document.getElementById("navMenu").classList.toggle("open");
-});
-
-document.querySelectorAll(".nav-menu a").forEach(link => {
-  link.addEventListener("click", () => {
-    document.getElementById("navMenu").classList.remove("open");
-  });
-});
-
-function applyPromoCode() {
-  const code = document.getElementById("cPromo").value.trim().toUpperCase();
-  const msg = document.getElementById("codeMsg");
-  if (code === "DELULU10") {
-    discountRate = 0.10;
-    activePromoCode = "DELULU10";
-    msg.style.color = "#1e7e46";
-    msg.textContent = "Kodi DELULU10 u aplikua (−10%).";
-    showToast("Ulja 10% u aplikua.");
-  } else if (!code) {
-    discountRate = 0;
-    activePromoCode = "";
-    msg.textContent = "";
+function applyPromo() {
+  const val = document.getElementById("fCode").value.trim().toUpperCase();
+  const note = document.getElementById("fCodeNote");
+  if (val === "DELULU10") {
+    promoRate = 0.10;
+    promoText = "DELULU10";
+    note.style.color = "#1f7a46";
+    note.textContent = "Kodi DELULU10 u aplikua (−10%).";
   } else {
-    discountRate = 0;
-    activePromoCode = "";
-    msg.style.color = "#96505b";
-    msg.textContent = "Kodi nuk është i vlefshëm.";
+    promoRate = 0;
+    promoText = "";
+    note.style.color = "#934e59";
+    note.textContent = val ? "Kod i pavlefshëm." : "";
   }
-  refreshSummary();
+  refreshTotals();
 }
 
-document.getElementById("applyCodeBtn").addEventListener("click", applyPromoCode);
-
-function copyPromoCode() {
-  navigator.clipboard?.writeText("DELULU10");
-  showToast("Kodi DELULU10 u kopjua.");
-}
-
-document.getElementById("vipForm").addEventListener("submit", e => {
+document.getElementById("homeOfferForm").addEventListener("submit", e => {
   e.preventDefault();
-  const input = document.getElementById("vipEmail");
-  if (!input.checkValidity()) {
-    input.reportValidity();
-    return;
-  }
-  document.getElementById("cPromo").value = "DELULU10";
-  applyPromoCode();
-
-  document.getElementById("vipResult").innerHTML = `
-    Faleminderit! Kodi juaj aktiv për 10% ulje është:<br>
-    <span class="code-chip">DELULU10 <button type="button" class="copy-mini" onclick="copyPromoCode()">Kopjo</button></span>
-  `;
-  input.value = "";
-  showToast("U aktivizua kodi DELULU10 (−10%).");
+  document.getElementById("fCode").value = "DELULU10";
+  applyPromo();
+  document.getElementById("homeOfferMsg").textContent = "Kodi DELULU10 (-10%) u aktivizua për porosinë tënde!";
+  document.getElementById("homeOfferEmail").value = "";
+  toast("Kodi DELULU10 u aktivizua!");
 });
 
-document.getElementById("checkoutForm").addEventListener("submit", e => {
+document.getElementById("orderForm").addEventListener("submit", e => {
   e.preventDefault();
   if (!cart.length) return;
+  const name = document.getElementById("fName").value.trim();
+  const phone = document.getElementById("fPhone").value.trim();
+  const address = document.getElementById("fAddress").value.trim();
+  const notes = document.getElementById("fNotes").value.trim();
 
-  const name = document.getElementById("cName").value.trim();
-  const phone = document.getElementById("cPhone").value.trim();
-  const address = document.getElementById("cAddress").value.trim();
-  const notes = document.getElementById("cNotes").value.trim();
+  const sub = cart.reduce((s, i) => s + i.price * i.qty, 0);
+  const disc = promoRate > 0 ? Math.round(sub * promoRate) : 0;
+  const final = sub - disc;
 
-  const sub = cart.reduce((acc, i) => acc + i.price * i.qty, 0);
-  const disc = discountRate > 0 ? Math.round(sub * discountRate) : 0;
-  const total = sub - disc;
-
-  let text = "Përshëndetje Delulu Boutique! Dua të porosis:\n\n";
-  text += `Emri: ${name}\nTelefoni: ${phone}\nAdresa: ${address}\n\n`;
-  text += "Artikujt:\n";
-  cart.forEach((item, idx) => {
-    text += `${idx + 1}. ${item.name} · Masa ${item.size} · Sasia ${item.qty} · ${money(item.price * item.qty)}\n`;
+  let msg = `Përshëndetje Delulu Boutique! Dua të porosis:\n\nEmri: ${name}\nTelefoni: ${phone}\nAdresa: ${address}\n\nProduktet:\n`;
+  cart.forEach((i, idx) => {
+    msg += `${idx + 1}. ${i.name} | Masa ${i.size} | Sasia ${i.qty} | ${formatLek(i.price * i.qty)}\n`;
   });
-  text += `\nNëntotali: ${money(sub)}\n`;
-  if (discountRate > 0) {
-    text += `Kodi: ${activePromoCode} (-10%) -> -${money(disc)}\n`;
-  }
-  text += `Totali: ${money(total)}\nTransporti konfirmohet.\n`;
-  if (notes) text += `Shënime: ${notes}\n`;
+  msg += `\nNëntotali: ${formatLek(sub)}\n`;
+  if (promoRate > 0) msg += `Kodi ${promoText}: -${formatLek(disc)}\n`;
+  msg += `Totali: ${formatLek(final)}\n`;
+  if (notes) msg += `Shënime: ${notes}\n`;
 
-  const url = "https://wa.me/18194867799?text=" + encodeURIComponent(text);
-  window.open(url, "_blank");
-  closeAllDrawers();
+  window.open("https://wa.me/18194867799?text=" + encodeURIComponent(msg), "_blank");
+  closePanels();
 });
 
-document.getElementById("yearNow").textContent = new Date().getFullYear();
+document.querySelectorAll(".pill-filter[data-cat]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    catFilter = btn.dataset.cat;
+    document.querySelectorAll(".pill-filter[data-cat]").forEach(b => b.classList.toggle("active", b === btn));
+    renderFullCatalog();
+  });
+});
 
-renderCatalog();
-renderRecent();
-refreshCartUI();
+document.querySelectorAll("[data-color]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    colorFilter = btn.dataset.color;
+    document.querySelectorAll("[data-color]").forEach(b => b.classList.toggle("active", b === btn));
+    renderFullCatalog();
+  });
+});
+
+document.getElementById("maxPriceRange").addEventListener("input", e => {
+  maxPriceFilter = Number(e.target.value);
+  document.getElementById("maxPriceLabel").textContent = formatLek(maxPriceFilter);
+  renderFullCatalog();
+});
+
+document.getElementById("catSearch").addEventListener("input", renderFullCatalog);
+document.getElementById("catSort").addEventListener("change", renderFullCatalog);
+document.getElementById("mobileBtn").addEventListener("click", () => {
+  document.getElementById("navLinks").classList.toggle("open");
+});
+
+document.getElementById("yearTxt").textContent = new Date().getFullYear();
+
+renderFeatured();
+updateCart();
 </script>
 </body>
 </html>
